@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="Task-1-Display-your-first-initial.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Task-2-Display-COMPUTER-ORGANIZATION.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Task-3-Display-a-character-at-row-5-column-30.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Task-4-Clear-the-screen-and-display-a-message-at-row-2-column-5.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Task-5-Read-a-character-without-echo-and-then-display-it.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Exercise-1-Display-one-character.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Exercise-2-Read-a-character-with-echo-then-display-it-again.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Exercise-3-Display-a-string.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Exercise-4-BIOS-teletype-character-output.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Exercise-5-Set-cursor-position-and-display-a-character.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Exercise-6-Clear-a-standard-80-×-25-text-screen.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Exercise-7-Wait-for-a-key-using-INT-16H.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Exercise-8-Check-whether-a-key-is-waiting-(nonblocking).asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+    <MASM Include="Exercise-9-Read-a-character-without-echo-using-DOS-AH=08H.asm">
+      <Filter>Source Files</Filter>
+    </MASM>
+  </ItemGroup>
+</Project>

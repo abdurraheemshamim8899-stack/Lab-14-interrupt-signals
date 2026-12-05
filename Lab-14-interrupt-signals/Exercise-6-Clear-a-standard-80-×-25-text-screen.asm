@@ -1,0 +1,7 @@
+INCLUDE Irvine32.inc 
+.CODE 
+MAIN PROC 
+    CALL Clrscr 
+    EXIT 
+MAIN ENDP 
+END MAIN 

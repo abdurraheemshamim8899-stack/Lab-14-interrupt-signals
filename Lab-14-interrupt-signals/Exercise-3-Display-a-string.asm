@@ -1,0 +1,11 @@
+INCLUDE Irvine32.inc 
+.DATA 
+MSG BYTE "HELLO STUDENTS",0 
+.CODE 
+MAIN PROC 
+    MOV EDX, OFFSET MSG 
+    CALL WriteString 
+  
+    EXIT 
+MAIN ENDP 
+END MAIN 
